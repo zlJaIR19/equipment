@@ -3,11 +3,17 @@
 :root {
   --background: #ffffff;
   --foreground: #171717;
+  --hvac-blue: #0077b6;
+  --hvac-blue-light: #00a8e8;
+  --hvac-blue-dark: #005577;
 }
 
 @theme inline {
   --color-background: var(--background);
   --color-foreground: var(--foreground);
+  --color-hvac-blue: var(--hvac-blue);
+  --color-hvac-blue-light: var(--hvac-blue-light);
+  --color-hvac-blue-dark: var(--hvac-blue-dark);
   --font-sans: var(--font-geist-sans);
   --font-mono: var(--font-geist-mono);
 }
